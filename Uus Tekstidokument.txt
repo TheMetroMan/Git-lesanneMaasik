@@ -1,4 +1,4 @@
-Lisa nimi: Karl-Lauri
+Lisa nimi: Alina Miruškova
 
 1. Mida teeb funktsioon mid: leiab keskmine
 
