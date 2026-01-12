@@ -1,0 +1,7 @@
+Lisa nimi:
+
+1. Mida teeb funktsioon mid:
+
+2. Mida teeb funktsioon max:
+
+3. Mida teeb funktsioon sum:
