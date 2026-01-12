@@ -1,6 +1,6 @@
 Lisa nimi:Karl-Lauri
 
-1. Mida teeb funktsioon mid:
+1. Mida teeb funktsioon mid: leiab keskmise
 
 2. Mida teeb funktsioon max:
 
