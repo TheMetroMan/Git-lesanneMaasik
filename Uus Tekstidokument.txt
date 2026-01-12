@@ -4,4 +4,4 @@ Lisa nimi: Karl-Lauri
 
 2. Mida teeb funktsioon max: leiab suurima
 
-3. Mida teeb funktsioon sum:
+3. Mida teeb funktsioon sum: leiab summa
