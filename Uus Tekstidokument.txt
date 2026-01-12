@@ -2,6 +2,6 @@ Lisa nimi:Karl-Lauri
 
 1. Mida teeb funktsioon mid: leiab keskmise
 
-2. Mida teeb funktsioon max:
+2. Mida teeb funktsioon max: leiab suurima arvu
 
 3. Mida teeb funktsioon sum:
